@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/proxies-1840%20live-brightgreen?style=for-the-badge" alt="Total Proxies" />
+  <img src="https://img.shields.io/badge/proxies-2022%20live-brightgreen?style=for-the-badge" alt="Total Proxies" />
   <img src="https://img.shields.io/badge/updated-every%204%20hours-blue?style=for-the-badge" alt="Update Frequency" />
   <img src="https://img.shields.io/badge/protocols-HTTP%20HTTPS%20SOCKS4%20SOCKS5-purple?style=for-the-badge" alt="Protocols" />
   <img src="https://img.shields.io/badge/license-MIT-orange?style=for-the-badge" alt="License" />
@@ -7,7 +7,7 @@
 
 # 🌐 Free Proxy List — HTTP, HTTPS, SOCKS4 & SOCKS5 (Updated Every 4 Hours)
 
-**1840 tested & working free proxies** — auto-scraped, validated, and sorted by speed — updated **6 times a day**.
+**2022 tested & working free proxies** — auto-scraped, validated, and sorted by speed — updated **6 times a day**.
 
 Free HTTP proxy list • Free HTTPS proxy list • Free SOCKS4 proxy list • Free SOCKS5 proxy list • Working proxy list 2025 • Daily updated proxy list • Proxy list for web scraping • Proxy list for Python • Best free proxy list GitHub
 
@@ -32,12 +32,12 @@ Free HTTP proxy list • Free HTTPS proxy list • Free SOCKS4 proxy list • Fr
 
 | Protocol | Working Proxies | Direct Download | Raw URL |
 |:--------:|:---------------:|:---------------:|:-------:|
-| **HTTP** | `628` | [📥 http.txt](proxies/http.txt) | `https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/http.txt` |
-| **HTTPS** | `118` | [📥 https.txt](proxies/https.txt) | `https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/https.txt` |
-| **SOCKS4** | `466` | [📥 socks4.txt](proxies/socks4.txt) | `https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/socks4.txt` |
-| **SOCKS5** | `628` | [📥 socks5.txt](proxies/socks5.txt) | `https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/socks5.txt` |
+| **HTTP** | `700` | [📥 http.txt](proxies/http.txt) | `https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/http.txt` |
+| **HTTPS** | `188` | [📥 https.txt](proxies/https.txt) | `https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/https.txt` |
+| **SOCKS4** | `494` | [📥 socks4.txt](proxies/socks4.txt) | `https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/socks4.txt` |
+| **SOCKS5** | `640` | [📥 socks5.txt](proxies/socks5.txt) | `https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/socks5.txt` |
 
-> 🕐 **Last Checked:** `2026-12-11 10:23:00 UTC`
+> 🕐 **Last Checked:** `2026-12-12 05:14:12 UTC`
 
 ---
 
