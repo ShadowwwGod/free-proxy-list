@@ -33,11 +33,11 @@ Free HTTP proxy list • Free HTTPS proxy list • Free SOCKS4 proxy list • Fr
 | Protocol | Working Proxies | Direct Download | Raw URL |
 |:--------:|:---------------:|:---------------:|:-------:|
 | **HTTP** | `700` | [📥 http.txt](proxies/http.txt) | `https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/http.txt` |
-| **HTTPS** | `209` | [📥 https.txt](proxies/https.txt) | `https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/https.txt` |
-| **SOCKS4** | `580` | [📥 socks4.txt](proxies/socks4.txt) | `https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/socks4.txt` |
+| **HTTPS** | `279` | [📥 https.txt](proxies/https.txt) | `https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/https.txt` |
+| **SOCKS4** | `510` | [📥 socks4.txt](proxies/socks4.txt) | `https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/socks4.txt` |
 | **SOCKS5** | `700` | [📥 socks5.txt](proxies/socks5.txt) | `https://raw.githubusercontent.com/ShadowwwGod/free-proxy-list/main/proxies/socks5.txt` |
 
-> 🕐 **Last Checked:** `2027-01-01 19:57:44 UTC`
+> 🕐 **Last Checked:** `2027-01-02 01:28:06 UTC`
 
 ---
 
